@@ -22,6 +22,7 @@
 
 - Appium
 - AppCrawler
+- [BitDive](https://bitdive.io/) - 零代码API测试平台，支持Java/Kotlin。自动捕获运行时行为，自动生成Mock，支持场景回放
 - [HttpRunner](https://github.com/httprunner/httprunner)
 - ATX
 - Jenkins
